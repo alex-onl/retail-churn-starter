@@ -1,2 +1,0 @@
-﻿This file simulates a generated chart or output artifact.
-In a real project, generated outputs often should not be versioned.
