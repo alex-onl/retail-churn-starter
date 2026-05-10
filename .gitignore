@@ -1,6 +1,7 @@
 .venv/
 venv/
 env/
+.env
 
 __pycache__/
 *.pyc
@@ -13,6 +14,6 @@ secrets/
 
 data/raw/
 data/processed/
-ouptuts/
+outputs/
 
 .DS_Store
